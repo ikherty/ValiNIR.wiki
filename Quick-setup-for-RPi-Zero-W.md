@@ -4,13 +4,15 @@
 2) Прошить образ на флешку RPi Zero W через RPi Imager(win way) или dd(linux way).
 3) Поменять конфиг на флешке для подключения RPi к роутеру: 
 в файле /etc/wpa_supplicant/wpa_supplicant.conf указать следующее содержимое:
+
 ` ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
  `update_config=1`
- `country=RU`
+ `country=GB`
  `network={`
      `ssid=<<ИМЯ_ТОЧКИ_ДОСТУПА>>`
      `psk=passwd`
  `}`
+
 4) Вернуть флешку в RPi, подать питание, дождаться загрузки системы и с наземной станции найти IP адрес RPi командой
 > nmap -sn 192.168.1.0/24
 
