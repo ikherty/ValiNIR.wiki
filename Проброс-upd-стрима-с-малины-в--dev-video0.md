@@ -16,3 +16,5 @@ rpi:
 gs:
 
 `gst-launch-1.0 udpsrc port=5000 ! decodebin ! videoconvert ! v4l2sink device=/dev/video0`
+
+https://www.raspberrypi.com/documentation/computers/camera_software.html#using-gstreamer
